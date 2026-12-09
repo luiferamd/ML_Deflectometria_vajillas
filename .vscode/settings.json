@@ -1,0 +1,12 @@
+{
+    "python.analysis.extraPaths": [
+        "C:/Users/UNALMED/Desktop/GitHub/ultralytics"
+    ],
+    "python-envs.pythonProjects": [
+        {
+            "path": ".",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        }
+    ]
+}

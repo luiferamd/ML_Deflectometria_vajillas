@@ -1,0 +1,8 @@
+#  — Dataset de defectos en vajilla cerámica (deflectometría)
+path: C:\Users\UNALMED\Desktop\datasets\YOLO26_tiled3\Data_Set_For_Training_YOLO_tiled_1024
+train: images/train
+val: images/val
+
+channels: 1   # imágenes en blanco y negro
+nc: 5
+names: ['pinhole', 'hendido', 'grano', 'rayon', 'grano_esmaltado']
