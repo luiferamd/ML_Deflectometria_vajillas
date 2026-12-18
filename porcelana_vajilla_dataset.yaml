@@ -1,0 +1,6 @@
+path: /home/odp/ProyectosODP/Dataset_For_Training
+train: images/train
+val:   images/val
+
+nc: 9
+names: ['pinhole', 'poro', 'hendido', 'grano', 'grano_esmaltado', 'rayon', 'defecto_crudo', 'despicado', 'borde_irregular']
